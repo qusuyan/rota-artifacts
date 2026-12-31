@@ -1,12 +1,15 @@
 [submodule "Avax-pEVM"]
 	path = Avax-pEVM
 	url = https://github.com/qusuyan/Avax-pEVM.git
+	branch = artifact-cleanup
 [submodule "avax-log-processing"]
 	path = avax-log-processing
 	url = https://github.com/qusuyan/avax-log-processing.git
+	branch = artifact-cleanup
 [submodule "libevm"]
 	path = libevm
 	url = https://github.com/qusuyan/libevm.git
+	branch = artifact-cleanup
 [submodule "firewood"]
 	path = firewood
 	url = https://github.com/ava-labs/firewood.git
