@@ -5,6 +5,8 @@ with Per-Worker Gas Limit*. This repository pins four repositories as
 submodules; clone it with `git clone --recurse-submodules`. The
 `Avax-pEVM`, `libevm` and `avax-log-processing` pins are commits on each
 fork's `artifact-cleanup` branch. Section numbers refer to the paper.
+`paper-full.pdf` is the extended version of the paper, with the appendices
+(the block-building algorithm and the correctness proofs).
 
 | Submodule | What it is | Paper |
 |---|---|---|
